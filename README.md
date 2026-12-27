@@ -1,8 +1,8 @@
 # PROJECT: π — The Vedic Rift
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=c9a66b)
+![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=c9a66b)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=c9a66b)
 
 **Project: π** is an interactive sci-fi story and Vedic Mathematics puzzle experience created by **Suryansh Kabisatpathy**. Players progress through 7 interactive chapters—turning ancient mathematical sutras into digital keys to seal the Vedic Rift.
 
