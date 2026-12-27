@@ -1,0 +1,98 @@
+:root {
+    --bg: #0b0b0b;
+    --panel: #151515;
+    --text: #e0e0e0;
+    --alert: #ff4d4d;
+    --success: #00ff66;
+    --accent: #00ffff;
+    --font-title: 'Orbitron', sans-serif;
+    --font-body: 'Roboto Mono', monospace;
+}
+
+body {
+    margin: 0;
+    padding-top: 40px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    display: flex;
+    justify-content: center;
+}
+
+.vault-container {
+    width: 90%;
+    max-width: 700px;
+}
+
+/* HEADER */
+.chapter-title {
+    font-family: var(--font-title);
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent);
+}
+.math-symbol { color: var(--text); }
+.subtitle { color: #aaa; }
+
+/* PANELS */
+.vault-panel {
+    background: var(--panel);
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.panel-title {
+    margin-top: 0;
+}
+
+/* TEXT */
+.vault-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+.alert { color: var(--alert); }
+.success-text { color: var(--success); font-size: 1rem; }
+
+/* INPUTS */
+input {
+    background: #000;
+    border: 1px solid #555;
+    color: var(--accent);
+    padding: 8px;
+    width: 120px;
+    margin: 10px 0;
+    font-family: var(--font-body);
+}
+
+/* BUTTON */
+.vault-button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-family: var(--font-title);
+    cursor: pointer;
+}
+.vault-button:hover {
+    background: var(--accent);
+    color: #000;
+}
+
+/* LOCK */
+.lock-inputs {
+    display: flex;
+    gap: 15px;
+}
+
+/* SUCCESS */
+.qr-placeholder {
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--accent);
+    margin: 20px auto;
+}
+
+.next-hint { color: var(--accent); }
+
+.hidden { display: none; }

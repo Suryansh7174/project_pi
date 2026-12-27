@@ -1,0 +1,161 @@
+:root {
+    --bg: #0d0d0d;
+    --panel: #1a1a1a;
+    --text: #f0f0f0;
+    --red: #ff3333;
+    --blue: #00ffff;
+    --green: #00ff00;
+    --font-title: 'Orbitron', sans-serif;
+    --font-body: 'Roboto Mono', monospace;
+}
+
+body {
+    margin: 0;
+    padding-top: 40px;
+    background: radial-gradient(circle, #111 0%, #000 70%);
+    color: var(--text);
+    font-family: var(--font-body);
+    display: flex;
+    justify-content: center;
+}
+
+.chamber-container {
+    width: 90%;
+    max-width: 650px;
+}
+
+/* HEADER */
+.chamber-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.chamber-title {
+    font-family: var(--font-title);
+    color: var(--red);
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px var(--red);
+}
+
+.math-symbol {
+    color: var(--blue);
+}
+
+.chamber-subtitle {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* PANELS */
+.context-panel {
+    background: var(--panel);
+    border: 1px solid var(--red);
+    padding: 15px;
+    margin-bottom: 30px;
+}
+
+.log-message {
+    margin: 8px 0;
+}
+
+.log-detail {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.error-log {
+    color: var(--red);
+}
+
+.success-log {
+    color: var(--green);
+}
+
+/* PUZZLE */
+.decomposition-panel {
+    background: var(--panel);
+    border: 3px solid var(--blue);
+    padding: 30px;
+    box-shadow: 0 0 30px rgba(0,255,255,0.3);
+}
+
+.trial-title {
+    color: var(--blue);
+    margin-top: 0;
+}
+
+.calculation-grid {
+    border: 2px solid #555;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.grid-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.decomposition-line {
+    border-top: 2px solid var(--red);
+    width: 80%;
+    margin: 20px auto;
+}
+
+.result-row {
+    justify-content: space-around;
+}
+
+.result-part {
+    border: 1px dashed var(--green);
+    padding: 10px;
+    text-align: center;
+}
+
+/* INPUTS */
+input {
+    background: #000;
+    border: 1px solid var(--blue);
+    color: var(--red);
+    padding: 6px;
+    width: 70px;
+    text-align: center;
+    font-family: var(--font-body);
+}
+
+.final-input {
+    width: 160px;
+    font-size: 1.4rem;
+    border-color: var(--green);
+    color: var(--green);
+}
+
+/* BUTTON */
+.cyber-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid var(--green);
+    color: var(--green);
+    font-family: var(--font-title);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cyber-button:hover {
+    background: var(--green);
+    color: #000;
+    box-shadow: 0 0 15px var(--green);
+}
+
+/* SUCCESS */
+.hidden {
+    display: none;
+}
+
+.riddle-hint {
+    color: var(--red);
+    font-size: 1rem;
+}

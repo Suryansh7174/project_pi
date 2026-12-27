@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT π | The Maze of the Cross</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="chapter3.css">
+</head>
+
+<body>
+
+<div class="grid-container">
+
+    <!-- HEADER -->
+    <header class="grid-header">
+        <h1 class="chapter-title">
+            PROJECT <span class="math-symbol">π</span> : CHAPTER 3
+        </h1>
+        <p class="subtitle">Ūrdhva–Tiryak • The Maze of the Cross</p>
+    </header>
+
+    <!-- CONTEXT -->
+    <section class="data-panel">
+        <p class="log-message alert-log">
+            URDHVA–TIRYAK PROTOCOL INITIATED
+        </p>
+        <p class="log-detail">
+            Solve <strong>412 × 321</strong> using vertical and crosswise multiplication.
+            Each step produces one digit of the final answer using carry logic.
+        </p>
+        <p class="log-detail">
+            Final objective: unlock the maze using the <strong>middle three digits</strong>.
+        </p>
+    </section>
+
+    <!-- GRID SOLVER -->
+    <section id="sutra-grid" class="data-panel grid-solver">
+
+        <h2 class="trial-title">TRIAL: 412 × 321</h2>
+
+        <div class="multiplier-display">
+            <span class="m-digit">4</span>
+            <span class="m-digit">1</span>
+            <span class="m-digit">2</span>
+            <span class="m-op">×</span>
+            <span class="m-digit">3</span>
+            <span class="m-digit">2</span>
+            <span class="m-digit">1</span>
+        </div>
+
+        <div id="calculation-steps">
+
+            <div class="step active" data-step="0">
+                <p class="step-label">Step 1 • Vertical</p>
+                <input type="number" id="ans-0" placeholder="2">
+                <span class="carry-label">Carry: 0</span>
+            </div>
+
+            <div class="step" data-step="1">
+                <p class="step-label">Step 2 • Crosswise</p>
+                <input type="number" id="ans-1" placeholder="5">
+                <span class="carry-label">Carry: 0</span>
+            </div>
+
+            <div class="step" data-step="2">
+                <p class="step-label">Step 3 • Triple Cross</p>
+                <input type="number" id="ans-2" placeholder="2">
+                <span class="carry-label">Carry: 1</span>
+            </div>
+
+            <div class="step" data-step="3">
+                <p class="step-label">Step 4 • Crosswise</p>
+                <input type="number" id="ans-3" placeholder="2">
+                <span class="carry-label">Carry: 1</span>
+            </div>
+
+            <div class="step" data-step="4">
+                <p class="step-label">Step 5 • Vertical</p>
+                <input type="number" id="ans-4" placeholder="13">
+                <span class="carry-label">Carry: 0</span>
+            </div>
+
+        </div>
+
+        <button id="check-btn" class="grid-button" onclick="checkStep()">
+            LOCK IN STEP 1
+        </button>
+
+        <p id="step-message" class="log-message">
+            Enter the correct digit for Step 1.
+        </p>
+
+    </section>
+
+    <!-- FINAL LOCK -->
+    <section id="final-lock" class="data-panel hidden">
+        <h2 class="trial-title">MAZE EXIT CODE</h2>
+        <p class="log-message alert-log">
+            Extract the middle three digits of <strong>132252</strong>.
+        </p>
+
+        <div class="lock-inputs">
+            <input class="digit-input" maxlength="1" id="code-1" onkeyup="moveFocus(this,'code-2')">
+            <input class="digit-input" maxlength="1" id="code-2" onkeyup="moveFocus(this,'code-3')">
+            <input class="digit-input" maxlength="1" id="code-3" onkeyup="checkLock()">
+        </div>
+
+        <p id="lock-message" class="log-message">
+            Enter the 3-digit core.
+        </p>
+    </section>
+
+    <!-- SUCCESS -->
+    <section id="success-tease" class="data-panel hidden">
+        <p class="log-message success-log">
+            MAZE CLEARED. PROCEED FORWARD.
+        </p>
+        <div class="qr-placeholder">QR</div>
+        <p class="riddle-hint">
+            NEXT: The World Turned Upside Down (Division)
+        </p>
+        <a class="next-btn" href="../chapter4/chapter4.html">Proceed to Chapter 4 →</a>
+    </section>
+
+</div>
+
+<script src="chapter3.js"></script>
+</body>
+</html>

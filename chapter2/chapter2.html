@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT π | The Shadow of the Base</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto+Mono&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="chapter2.css">
+</head>
+
+<body>
+
+<div class="chamber-container">
+
+    <!-- HEADER -->
+    <header class="chamber-header">
+        <h1 class="chamber-title">
+            PROJECT <span class="math-symbol">π</span>
+        </h1>
+        <p class="chamber-subtitle">
+            Sutra Integrity Check • Nikhilam (Base 100)
+        </p>
+    </header>
+
+    <!-- STORY CONTEXT -->
+    <section class="context-panel">
+        <p class="log-message error-log">
+            WARNING: Numerical imbalance detected.
+        </p>
+        <p class="log-detail">
+            The Shadow can only be removed by decomposing the numbers using the Nikhilam Sutra.
+            Since the base is 100, the right part must contain exactly two digits.
+        </p>
+    </section>
+
+    <!-- PUZZLE CHAMBER -->
+    <section class="decomposition-panel">
+
+        <h2 class="trial-title">FINAL TRIAL: 105 × 107</h2>
+
+        <div class="calculation-grid">
+
+            <div class="grid-row">
+                <span>Deviation of 105 from base 100:</span>
+                <input type="number" id="devA" placeholder="+5" required>
+            </div>
+
+            <div class="grid-row">
+                <span>Deviation of 107 from base 100:</span>
+                <input type="number" id="devB" placeholder="+7" required>
+            </div>
+
+            <div class="decomposition-line"></div>
+
+            <div class="grid-row result-row">
+                <div class="result-part">
+                    <label>Left Part (Cross Addition)</label>
+                    <input type="number" id="leftPart" placeholder="112" required>
+                </div>
+
+                <div class="result-part">
+                    <label>Right Part (Tail Product)</label>
+                    <input type="number" id="rightPart" placeholder="35" required>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="final-answer-prompt">FINAL ANSWER</p>
+        <input type="number" id="finalAnswer" class="final-input" placeholder="11235" required>
+
+        <button class="cyber-button" onclick="checkPuzzle()">
+            INJECT SUTRA SOLUTION
+        </button>
+
+        <p id="puzzleMessage" class="log-message">
+            Awaiting correct decomposition...
+        </p>
+
+    </section>
+
+    <!-- SUCCESS PANEL -->
+    <section id="successPanel" class="context-panel hidden">
+        <p class="log-message success-log">
+            SUTRA VERIFIED. SHADOW DISSIPATED.
+        </p>
+        <p class="riddle-hint">
+            NEXT: The Maze of the Cross (Vertically & Crosswise)
+        </p>
+        <a class="cyber-button" style="display:inline-block;text-decoration:none;" href="../chapter3/chapter3.html">Proceed to Chapter 3 →</a>
+    </section>
+
+</div>
+
+<script src="chapter2.js"></script>
+</body>
+</html>
