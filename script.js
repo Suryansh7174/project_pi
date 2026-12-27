@@ -97,9 +97,29 @@ const enableSmoothScroll = () => {
     });
 };
 
+// 4. Chapter Completion Progress Tracker
+const updateProgress = () => {
+    const progressEl = document.getElementById('rift-progress');
+    const cards = document.querySelectorAll('.chapter-card[href*="chapter"]');
+    if (!progressEl || !cards.length) return;
+
+    let solved = 0;
+    cards.forEach((card, idx) => {
+        const ch = idx + 1;
+        try {
+            if (localStorage.getItem(`projectpi_ch${ch}_solved`) === '1') {
+                solved++;
+                card.classList.add('is-solved');
+            }
+        } catch (e) {}
+    });
+    progressEl.textContent = `${solved} / 7 Sutras Decoded`;
+};
+
 // Initialization
 document.addEventListener('DOMContentLoaded', () => {
     initParticles();
     revealOnScroll();
     enableSmoothScroll();
+    updateProgress();
 });

@@ -53,6 +53,7 @@ function checkLock() {
         msg.textContent = "EXIT GRANTED.";
         msg.className = "log-message success-log";
         document.getElementById("final-lock").classList.add("hidden");
+        try{localStorage.setItem('projectpi_ch3_solved','1');}catch(e){}
         document.getElementById("success-tease").classList.remove("hidden");
     } else if (code.length === 3) {
         msg.textContent = "INCORRECT CORE. TRY AGAIN.";

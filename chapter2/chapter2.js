@@ -32,6 +32,7 @@ function checkPuzzle() {
     ) {
         message.textContent = "✔ Sutra integrity confirmed.";
         message.className = "log-message success-log";
+        try{localStorage.setItem('projectpi_ch2_solved','1');}catch(e){}
         document.getElementById("successPanel").classList.remove("hidden");
     } else {
         message.textContent = "✖ Decomposition failed. Recheck your steps.";

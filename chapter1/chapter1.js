@@ -79,6 +79,7 @@ function checkCode() {
         [document.getElementById('code-1'), document.getElementById('code-2'), document.getElementById('code-3')]
             .forEach(el => el.classList.add('success-border'));
         
+        try{localStorage.setItem('projectpi_ch1_solved','1');}catch(e){}
         portalMsg.innerHTML = 'ACCESS GRANTED. <a href="../chapter2/chapter2.html" style="color:var(--neon-blue);text-decoration:underline;margin-left:8px;">Proceed to Chapter 2 →</a>';
         portalMsg.style.color = "var(--neon-blue)";
         portalMsg.style.textShadow = "0 0 10px var(--neon-blue)";

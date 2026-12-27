@@ -26,6 +26,7 @@ function unlockVault() {
     if (q === 11 && r === 68) {
         msg.textContent = "Balance restored.";
         msg.style.color = "#00ff66";
+        try{localStorage.setItem('projectpi_ch4_solved','1');}catch(e){}
         document.getElementById("success-panel").classList.remove("hidden");
     } else {
         msg.textContent =
